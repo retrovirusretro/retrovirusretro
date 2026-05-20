@@ -1,46 +1,28 @@
-# Hi, I'm building bridges 🌉
+### Merhaba, ben Gökhan 👋
 
-**Chinese AI Ecosystem → Western Community**
-
-I write English integration guides for underrated Chinese open-source AI tools — the ones with 20K+ stars that nobody in the West has heard of.
+Bilgisayar mühendisi. Faydalı şeyler yapmaya çalışıyorum — açık kaynak, ücretsiz, herkesin kullanabileceği.
 
 ---
 
-## Active Projects
+**Şu an üzerinde çalıştıklarım:**
 
-| Repo | What it is | Status |
-|------|-----------|--------|
-| [weknora-english-guide](https://github.com/retrovirusretro/weknora-english-guide) | Tencent's new RAG framework — MIT, Ollama-native | 🔴 Live |
-| [chinese-ai-tools-english-guide](https://github.com/retrovirusretro/chinese-ai-tools-english-guide) | FastGPT · MaxKB · DB-GPT · WeKnora — one place | 🔴 Live |
-| [voice-ai-local-stack](https://github.com/retrovirusretro/voice-ai-local-stack) | FunASR + CosyVoice 3 + Ollama + n8n — full local voice pipeline | 🟡 Building |
-| [fastgpt-production-stack](https://github.com/retrovirusretro/fastgpt-production-stack) | FastGPT + Nginx + SSL + Qdrant — production-ready | 🟡 Building |
+- 🌉 Çin açık kaynak AI ekosistemini Batı'ya taşıyan entegrasyon rehberleri
+- 🛒 [AmazenLens](https://amazenlens.com) — Amazon satıcıları için AI destekli araştırma platformu
 
 ---
 
-## My Stack
+**Open source projects:**
 
-All guides use Docker Compose. Everything tested locally.
-
-```
-Ollama · n8n · Qdrant · PostgreSQL/pgvector · Redis · Crawl4ai
-```
-
----
-
-## Why This?
-
-These tools exist. The documentation doesn't — not in English.
-
-> "Ollama made llama.cpp accessible (40K ⭐). Open-WebUI made Ollama accessible (50K ⭐).
-> The pattern works. I'm applying it to the Chinese AI ecosystem."
+| Repo | What it does |
+|------|-------------|
+| [chinese-ai-tools-english-guide](https://github.com/retrovirusretro/chinese-ai-tools-english-guide) | FastGPT, MaxKB, DB-GPT, WeKnora, RAGFlow — English guides for underrated Chinese AI tools |
+| [weknora-english-guide](https://github.com/retrovirusretro/weknora-english-guide) | Tencent's WeKnora RAG framework — first English integration guide |
+| [voice-ai-local-stack](https://github.com/retrovirusretro/voice-ai-local-stack) | FunASR + CosyVoice 3 + Ollama + n8n — full local voice AI pipeline |
+| [fastgpt-production-stack](https://github.com/retrovirusretro/fastgpt-production-stack) | FastGPT with Nginx + SSL + Qdrant — production-ready |
+| [maxkb-english-guide](https://github.com/retrovirusretro/maxkb-english-guide) | MaxKB (Apache 2.0, 20K+ stars) — simplest RAG, first English guide |
 
 ---
 
-## Also Building
+**Stack:** Python · FastAPI · React · Docker · PostgreSQL · Qdrant · Ollama · n8n
 
-[AmazenLens](https://amazenlens.com) — AI-powered Amazon research platform for sellers.
-FastAPI · React · Supabase · Stripe · Qdrant
-
----
-
-*Find me on [Dev.to](https://dev.to) | PRs welcome on any guide repo*
+**İletişim:** [x.com/overseas_0](https://x.com/overseas_0)
