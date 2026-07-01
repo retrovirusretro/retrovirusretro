@@ -1,4 +1,4 @@
-### Merhaba, ben Gökhan 👋
+### Merhaba 👋
 
 Bilgisayar mühendisi. Faydalı şeyler yapmaya çalışıyorum — açık kaynak, ücretsiz, herkesin kullanabileceği.
 
